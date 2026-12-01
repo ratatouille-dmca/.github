@@ -1,12 +1,20 @@
-## Hi there 👋
+# Ratatouille DMCA
 
-<!--
+An independent initiative focused on documenting potential copyright infringement and supporting the protection of intellectual property through legitimate reporting channels.
 
-**Here are some ideas to get you started:**
+## Purpose
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+- Document potential instances of unauthorised redistribution and copyright infringement.
+- Organise relevant evidence and source references.
+- Support legitimate copyright and DMCA reporting processes.
+- Promote responsible handling of intellectual property.
+
+## Copyright and Reporting
+
+All reports should be accurate, evidence-based, and submitted by the copyright holder or an authorised representative. Allegations do not constitute proof of infringement.
+
+For content hosted on GitHub, please refer to [GitHub's DMCA Takedown Policy](https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy).
+
+## Disclaimer
+
+Ratatouille DMCA is an independent initiative and is not affiliated with GitHub or any copyright enforcement authority. Nothing published by this organisation constitutes legal advice.
